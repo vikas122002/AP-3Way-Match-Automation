@@ -1,0 +1,9 @@
+{
+  "title": "Invoice Schema",
+  "type": "object",
+  "properties": {
+    "invoice_id": {
+      "type": "string"
+    }
+  }
+}

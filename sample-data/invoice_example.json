@@ -1,0 +1,5 @@
+{
+  "invoice_id": "INV-001",
+  "vendor": "ACME Supplies",
+  "total_amount": 1234.56
+}
